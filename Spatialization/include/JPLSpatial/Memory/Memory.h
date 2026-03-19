@@ -21,7 +21,11 @@
 
 #include "JPLSpatial/Core.h"
 
+#ifdef __APPLE__
+#include <stdlib.h>
+#else
 #include <malloc.h>
+#endif
 #include <memory>
 #include <type_traits>
 #include <concepts>
